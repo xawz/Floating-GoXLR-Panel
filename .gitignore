@@ -1,0 +1,17 @@
+/target/
+/dist/
+/.cargo/
+/release-staging/
+/*.zip
+/*.sha256
+*.wav
+*.mp3
+*.pcm
+*.log
+*.bgra
+settings.json
+mock-*.json
+mock-*.jsonl
+smoke-report.json
+__pycache__/
+*.pyc
